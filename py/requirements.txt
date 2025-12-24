@@ -1,8 +1,6 @@
 numpy
 packaging
 pybind11==2.6.2
---extra-index-url https://download.pytorch.org/whl/test/cu129
-torch>=2.8.0,<2.9.0
---extra-index-url https://pypi.ngc.nvidia.com
+torch>=2.9.0,<2.10.0
 pyyaml
 dllist
